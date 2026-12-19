@@ -1,0 +1,310 @@
+[
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.embedded.block.generic.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "begin",
+		"t": "text.tex.latex meta.embedded.block.generic.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.embedded.block.generic.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "mplibcode",
+		"t": "text.tex.latex meta.embedded.block.generic.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.embedded.block.generic.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "beginfig(1);",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    numeric u; u=10pt;",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    pickup pencircle scaled .4pt;",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    draw fullcircle scaled 1u;",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    draw (-.3u,-.1u)..(0,-.3u)..(.3u,-.1u);",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    pickup pencircle scaled .8pt;",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    draw (0,0);",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "    draw (-.2u,.2u); draw (.2u,.2u);",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "endfig;",
+		"t": "text.tex.latex meta.embedded.block.generic.latex meta.function.embedded.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.embedded.block.generic.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "end",
+		"t": "text.tex.latex meta.embedded.block.generic.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.embedded.block.generic.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "mplibcode",
+		"t": "text.tex.latex meta.embedded.block.generic.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.embedded.block.generic.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "begin",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "metapost",
+		"t": "text.tex.latex meta.function.environment.general.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "verbatimtex",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "  ",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex meta.preamble.latex keyword.control.preamble.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "documentclass",
+		"t": "text.tex.latex meta.function.environment.general.latex meta.preamble.latex keyword.control.preamble.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex meta.preamble.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "article",
+		"t": "text.tex.latex meta.function.environment.general.latex meta.preamble.latex support.class.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex meta.preamble.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "  ",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "begin",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "document",
+		"t": "text.tex.latex meta.function.environment.general.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "etex;",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "beginfig(1);",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "    draw fullcircle scaled 1u;",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "endfig;",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "end",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "end",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "metapost",
+		"t": "text.tex.latex meta.function.environment.general.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "begin",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "metapost*",
+		"t": "text.tex.latex meta.function.environment.general.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "beginfig(2);",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "    draw (0,0)--(1,1);",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "endfig;",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "end",
+		"t": "text.tex.latex meta.function.environment.general.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex punctuation.definition.function.latex"
+	},
+	{
+		"c": "end",
+		"t": "text.tex.latex meta.function.environment.general.latex support.function.be.latex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.begin.latex"
+	},
+	{
+		"c": "metapost*",
+		"t": "text.tex.latex meta.function.environment.general.latex variable.parameter.function.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex meta.function.environment.general.latex punctuation.definition.arguments.end.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+	},
+	{
+		"c": "directmetapost",
+		"t": "text.tex.latex support.function.general.tex"
+	},
+	{
+		"c": "{draw (0,0)--(100,100);}",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+	},
+	{
+		"c": "directmetapost",
+		"t": "text.tex.latex support.function.general.tex"
+	},
+	{
+		"c": "[",
+		"t": "text.tex.latex punctuation.definition.brackets.tex"
+	},
+	{
+		"c": "onepass",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "]",
+		"t": "text.tex.latex punctuation.definition.brackets.tex"
+	},
+	{
+		"c": "{beginfig(1); draw fullcircle scaled 1cm; endfig;}",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "\\",
+		"t": "text.tex.latex support.function.general.tex punctuation.definition.function.tex"
+	},
+	{
+		"c": "directmetapost",
+		"t": "text.tex.latex support.function.general.tex"
+	},
+	{
+		"c": "{",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "  beginfig(1);",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "      draw (0,0)..(50,50)..(100,0);",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "  endfig;",
+		"t": "text.tex.latex"
+	},
+	{
+		"c": "}",
+		"t": "text.tex.latex"
+	}
+]

@@ -19,6 +19,7 @@ const mintedLanguages = [
     {name: ['jl', 'julia'], source: 'source.julia'},
     {name: ['js', 'javascript'], source: 'source.js'},
     {name: ['lua'], source: 'source.lua'},
+    {name: ['metapost'], source: 'source.metapost'},
     {name: ['py', 'python', 'sage'], source: 'source.python'},
     {name: ['rb', 'ruby'], source: 'source.ruby'},
     {name: ['rust'], source: 'source.rust'},

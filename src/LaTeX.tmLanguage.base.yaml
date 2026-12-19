@@ -217,6 +217,25 @@ repository:
         - include: text.tex.latex#songs-chords
   embedded-code-env:
     patterns:
+    - begin: \s*\\begin\{((?:mpost|mplibcode|metapost)\*?)\}(?:\[.*\])?
+      captures:
+        '0':
+          patterns:
+          - include: '#macro-with-args-tokenizer'
+      end: \\end\{\1\}
+      contentName: source.metapost
+      patterns:
+      - include: source.metapost
+    - begin: \s*((\\)mplib)
+      captures:
+        '1':
+          name: support.function.verb.latex
+        '2':
+          name: punctuation.definition.function.latex
+      end: ((\\)endmplib)
+      contentName: source.metapost
+      patterns:
+      - include: source.metapost
     - begin: (?:^\s*)?\\begin\{(lstlisting|minted|pyglist)\}(?=\[|\{)
       captures:
         '0':
@@ -527,6 +546,24 @@ repository:
       patterns:
       - include: source.lua
       - include: text.tex#braces
+    - begin: ((\\)directmetapost)(\[.*\])?(\{)
+      beginCaptures:
+        '1':
+          name: support.function.verb.latex
+        '2':
+          name: punctuation.definition.function.latex
+        '3':
+          patterns:
+            - include: "#optional-arg-bracket"
+        '4':
+          name: punctuation.definition.arguments.begin.latex
+      end: \}
+      endCaptures:
+        '0':
+          name: punctuation.definition.arguments.end.latex
+      contentName: source.metapost
+      patterns:
+      - include: source.metapost
     - includeCacheMeCodeMacroBlock: ''
     - begin: ((\\)cacheMeCode)(?=\[|\{)
       end: (?<=\})

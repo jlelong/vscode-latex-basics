@@ -1,0 +1,39 @@
+\begin{mplibcode}
+beginfig(1);
+    numeric u; u=10pt;
+    pickup pencircle scaled .4pt;
+    draw fullcircle scaled 1u;
+    draw (-.3u,-.1u)..(0,-.3u)..(.3u,-.1u);
+    pickup pencircle scaled .8pt;
+    draw (0,0);
+    draw (-.2u,.2u); draw (.2u,.2u);
+endfig;
+\end{mplibcode}
+
+\begin{metapost}
+verbatimtex
+  \documentclass{article}
+  \begin{document}
+etex;
+beginfig(1);
+    draw fullcircle scaled 1u;
+endfig;
+end
+\end{metapost}
+
+\begin{metapost*}
+beginfig(2);
+    draw (0,0)--(1,1);
+endfig;
+end
+\end{metapost*}
+
+\directmetapost{draw (0,0)--(100,100);}
+
+\directmetapost[onepass]{beginfig(1); draw fullcircle scaled 1cm; endfig;}
+
+\directmetapost{
+  beginfig(1);
+      draw (0,0)..(50,50)..(100,0);
+  endfig;
+}
